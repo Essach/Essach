@@ -1,5 +1,7 @@
 <p align="center">
-  AI gonna take yo job
+  "AI gonna take yo job"
+</p>
+<p align="center">
   <img src="notlistening-not-listening.gif" alt="Banner" width="50%">
 </p>
 
